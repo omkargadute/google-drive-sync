@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+.secrets/
+cache/
+benchmark-cache/
+test-data/
+credentials*.json
+token*.json
+/connector/
+.env
+.env.*
+/*report*.json
+/drive-sync-report.jso
